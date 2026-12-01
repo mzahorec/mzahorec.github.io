@@ -3,23 +3,23 @@ permalink: /teaching/
 title: "Teaching"
 ---
 
-## Teaching Portfolio
 
-My teaching philosophy, course evaluations, and sample syllabi are available here: [my teaching portfolio](https://drive.google.com/file/d/1yAbc2VfK00zT_QFcNLOvCTpIGlizOZx7/view?usp=sharing).
+I am a lecturer at the University of Georgia, with a joint appointment in the Department of Philosophy and the Institute for Artificial Intelligence. I teach courses in philosophy, cognitive science, and AI. Below are a handful of courses that I have recently taught.
 
 <br>
-## Sample Course Descriptions (see Teaching Portfolio for syllabi)
+
+## Selected Recent Courses
 
 
-#### Theory and Ethics of AI
+#### Introduction to Cognitive Science ([PHIL/PSYC/ARTI/LING 3550](https://bulletin.uga.edu/Course/Details/7025))
 
-This course covers central topics in the theory and ethics of artificial intelligence. After providing background on philosophy and AI, we dig into non-generative AI, followed by generative AI. About both of these, we focus on persistent issues and difficult dilemmas. We approach these issues and dilemmas with an interdisciplinary perspective, highlighting especially the connections between philosophy, politics, law, computer science, and data science. Main topics include fairness and bias in algorithmic systems, epistemic opacity and its practical and ethical upshots, and the appropriate scope for the use of AI in our lives and work.
+Interdisciplinary study of mind and intelligent activity that forms cognitive sciences. Contributions of psychology, philosophy, linguistics, biology, anthropology, computer science, and education toward uncovering important aspects of the mind and intelligent activity are discussed.
 
-#### Environmental Ethics
+#### Artificial Intelligence (CSCI/ARTI 4550/6550)
 
 This course covers some central topics in environmental ethics and related fields: pollution, environmental destruction, and related human behavior and policies; food production, distribution, and related issues; and poverty and its relation to the aforementioned topics. In addition to covering some concrete issues under each of these headings, we will cover some introductory material in value theory, philosophy of science, and logic. On these fronts, we aim to develop the skills and gain the concepts required to read, evaluate, and produce philosophical arguments about environmental issues and policies. By the end of the semester, students should be able to read, discuss, and write about issues in environmental ethics in a respectful, clear, and productive manner. This involves having (1) a strong understanding of and ability to work with some central concepts and conceptual distinctions (e.g., intrinsic versus instrumental value and normative versus non-normative claims); (2) a general awareness of some central issues in environmental ethics; and (3) a general philosophical skillset which includes the ability to understand, evaluate, discuss, and create abstract arguments in a clear and respectful manner.
 
-#### Reasoning and Critical Thinking
+#### Logic and Critical Thinking
 
 **Note:** *I teach this course with materials developed by Mike Bishop (Professor, FSU Philosophy).*
 
@@ -39,51 +39,6 @@ The first half of the course covers sentential logic; the second half covers pre
 Those who acquire the knowledge and skills taught in this course will be able to:<br>
 (i) distinguish between good and bad reasoning, whatever the topic, and explain the difference; and<br>
 (ii) think critically about any subject matter, and produce cogent arguments concerning it.
-
-<br>
-#### Teaching Areas
-
-I am would be glad to teach in the following areas, or adjacent ones.
-<br><br>
-**Philosophy**
-
- - Introduction to Philosophy
- - Philosophy of Science
- - Philosophy of AI
- - Data Ethics
- - AI Ethics
- - Technology Ethics
- - Applied Ethics
- - Environmental Ethics
- - Engineering Ethics
- - Ethical Theory (especially virtue ethics and Kantian ethics)
- - Logic
- - Reasoning and Critical Thinking
- - Kant (his theoretical or practical philosophy)
- - Metaphysics (esp. as it relates to phil sci and to realism/anti-realism debates)
- - Epistemology (esp. of AI)
- - Action Theory (intentional action, causal action theory, etc.)
- - Philosophy of Action (free will, moral responsibility, etc.)
- - Philosophy of Language
- - Ordinary Language Philosophy
- - Wittgenstein
- - History of Analytic Philosophy
- - Pragmatism
- - Experimental Philosophy
- 
-<br>
-**Computer/Data Science**
-
- - Data Science
- - Data Ethics
- - Explainable/Interpretable AI
- - AI Evaluation
- - History/Theory of AI
- - Theory of Computation
- - Logic for Computer Science
- - Digital Humanities
-
-
 
 
 
