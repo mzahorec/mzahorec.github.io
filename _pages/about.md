@@ -3,22 +3,18 @@ permalink: /about/
 title: "About"
 ---
 
-<img src="/assets/images/portrait2.JPG" alt="portrait with grey shirt" width="300">
+<img src="/assets/images/portrait2.JPG" alt="portrait with grey shirt" width="250">
 
 Hello!
 
-I'm Mike Zahorec--a philosopher and computer scientist.
+I'm Michael (Mike) Zahorec--a philosopher and computer scientist. Since 2026, I am a Lecturer at the University of Georgia. I am jointly appointed in the [Department of Philosophy](https://www.phil.uga.edu) and the [Institute for Artificial Intelligence (IAI)](https://www.ai.uga.edu). Before starting at UGA, I completed my PhD (Philosophy) and MS (Computer Science) at Florida State University.
 
-My research focuses on our concepts and classifications—from [AI methods](/research/#understanding-ai) to the [objects of scientific theories](/research/#natural-kinds-towards-a-revised-picture) to [ordinary language](/research/#linguistic-corpora-and-ordinary-language-on-the-dispute-between-ryle-and-austin-about-the-use-of-voluntary-involuntary-voluntarily-and-involuntarily).
+My core research interests are in philosophy of AI and philosophy of science. I also often think and teach about cognitive science. For an up-to-date list of publications, check my [page on PhilPeople](https://philpeople.org/profiles/michael-zahorec) or my [CV](/CV/).
 
-My dissertation engages with the philosophy of science literature on kinds. I defend what I call *permissive pluralist realism*. [This short paper](/research/#kinds-are-what-there-isand-how-we-think-of-it) and [this longer paper](/research/#natural-kinds-towards-a-revised-picture) are from my dissertation.
+Recently, I have been writing about [our epistemic situation with respect to generative AI systems](https://philpapers.org/rec/ZAHUAC) and about [responsible AI use](https://philpapers.org/rec/ZAHAAI-3). How well do researchers understand contemporary AI systems? How well *could* these systems be understood? Practically and ethically speaking, why does understanding them matter? In my work, I aim to help make progress on what I think is the core question of AI ethics: How can we responsibly use AI?
 
-I work on the ethics and theory of AI, focusing on epistemic issues. From various [theoretical](/research/#understanding-ai) and [normative](/research/#getting-clear-about-opacity-a-variety-of-terminologies-and-their-significance-in-the-era-of-generative-ai) angles, I have been working out our epistemic relationships to different AI systems, especially when understood with different explainablity methods. I have [developed and applied empirical methods](/research/#llm-explainability-conceptual-foundations-and-an-empirical-study-of-natural-language-explanations) for evaluating LLM self-explanations. Relatedly, I wrote a short paper about a [responsible use paradigm](/research/#a-paradigm-for-responsible-ai-use) for LLMs.
+My dissertation--[*Scientific Kinds, Knowledge, and Ontology*](https://philpapers.org/rec/ZAHSKK)--engaged with the philosophy of science literature on kinds. I defended a permissive, pluralist realism about kinds.
 
-I am interested in AI evaluation more generally. Beyond being theoretically and technically very interesting, it is normatively significant: whether and in what contexts we should use or rely on systems depends, in large part, on how well they perform in relevant contexts. I have done [relevant industry work](/cv/) and [academic research](/research/#llm-explainability-conceptual-foundations-and-an-empirical-study-of-natural-language-explanations).
+Finally, I am interested in ordinary language and philosophy of action. My first (co-authored) publication empirically assessed philosophical claims about 'voluntary' and 'involuntary' action. What do *you* think it means to say that one did something *voluntarily*?
 
-In [this interview](https://artsandsciences.fsu.edu/spectrum-winter-2026/article/assessing-ai), I described some of my projects and ideas.
-
-I am involved in various [projects](/projects/), many in digital humanities.
-
-Thank you for visiting my site. If you'd like to make a similar one, check out [the template for this website](https://github.com/mmistakes/mm-github-pages-starter?tab=readme-ov-file)—it's free!
+Thank you for visiting my site. If you'd like to make a similar one, check out [the template](https://github.com/mmistakes/mm-github-pages-starter?tab=readme-ov-file).
