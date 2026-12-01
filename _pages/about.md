@@ -7,7 +7,7 @@ title: "About"
 
 Hello!
 
-I'm Michael (Mike) Zahorec--a philosopher and computer scientist. Since 2026, I am a Lecturer at the University of Georgia. I am jointly appointed in the [Department of Philosophy](https://www.phil.uga.edu) and the [Institute for Artificial Intelligence (IAI)](https://www.ai.uga.edu). Before starting at UGA, I completed my PhD (Philosophy) and MS (Computer Science) at Florida State University.
+I'm Michael (Mike) Zahorec. Since 2026, I am a Lecturer at the University of Georgia. I am jointly appointed in the [Department of Philosophy](https://www.phil.uga.edu) and the [Institute for Artificial Intelligence (IAI)](https://www.ai.uga.edu). Before starting at UGA, I completed my PhD (Philosophy) and MS (Computer Science) at Florida State University.
 
 My core research interests are in philosophy of AI and philosophy of science. I also often think and teach about cognitive science. For an up-to-date list of publications, check my [page on PhilPeople](https://philpeople.org/profiles/michael-zahorec) or my [CV](/CV/).
 
