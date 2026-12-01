@@ -3,7 +3,7 @@ permalink: /about/
 title: "About"
 ---
 
-![Mike Zahorec portrait with orange vest](/assets/images/portrait2.JPG)
+<img src="/assets/images/portrait2.JPG" alt="portrait with grey shirt" width="300">
 
 Hello!
 
