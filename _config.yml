@@ -58,20 +58,21 @@ plugins:
 author:
   name   : "Michael Zahorec"
   avatar : "/assets/images/portrait2.JPG"
-  bio    : "Philosopher & Computer Scientist. AI Ethics, Explainability, and Evaluation. Philosophy of Science."
+  bio    : "Philosopher & Computer Scientist. AI Ethics. Explainable AI. Philosophy of Science."
   links:
-    - label: "Florida State University"
+    - label: "University of Georgia"
       icon: "fas fa-fw fa-university"
-      url: "https://philosophy.fsu.edu/person/michael-zahorec"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/michael-zahorec/"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/mzahorec"
+      url: "https://www.phil.uga.edu/directory/people/michael-zahorec"
     - label: "PhilPeople"
       icon: "fas fa-fw fa-users"
       url: "https://philpeople.org/profiles/michael-zahorec"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/michael-zahorec/"
+    #- label: "GitHub"
+    #  icon: "fab fa-fw fa-github"
+    #  url: "https://github.com/mzahorec"
+
 
 footer:
   links:
@@ -84,9 +85,9 @@ footer:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/michael-zahorec/"
-   # - label: "GitHub"
-   #   icon: "fab fa-fw fa-github"
-   #   url: "https://github.com/mzahorec"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/mzahorec"
 
 
 analytics:
