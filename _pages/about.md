@@ -4,7 +4,7 @@ title: "About"
 ---
 
 <img src="/assets/images/portrait2.JPG" alt="portrait with grey shirt" width="250">
-<small>Photo by Kali Grecia</small>
+<small style="display: block; clear: both;">Photo by Kali Grecia</small>
 
 Hello!
 
